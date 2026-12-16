@@ -1,5 +1,7 @@
 # AWS EC2 Drydock
 
+<a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square" alt="All Contributors"></a>
+
 Provisions Kubernetes nodes as EC2 instances via a hand-rolled EC2 Query API client (form POST + SigV4 signing, XML responses) — no AWS SDK dependency, pure Go like the other drydocks.
 
 The deploy form's **template** is an AMI ID. CPU/RAM come from the deploy form (mapped to the smallest fitting instance type from a built-in catalog matching the AMI architecture, unless pinned); the first disk sizes the root EBS volume, extra disks become tagged EBS volumes attached to the instance.
@@ -82,3 +84,16 @@ Self-referencing rules on the group (same group in/out) cover the node-to-node t
 ## Build & install
 
 Built by `cmd/tools/buildplugins` into `plugins/drydocks/<os>/<arch>/ec2.hdp` (+ this README as `ec2.md`) like every plugin, or upload the binary in the Drydocks view / `harbormaster drydock install`.
+
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
